@@ -1,16 +1,38 @@
-# React + Vite
+# 이미지 갤러리 프로젝트
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+이 프로젝트는 React와 Vite를 기반으로 만든 이미지 검색 갤러리입니다. Pixabay API를 이용해 원하는 키워드로 이미지를 검색하고, 검색 결과를 카드 형태로 보여줍니다.
 
-Currently, two official plugins are available:
+## 주요 기능
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- 이미지 검색 기능
+- 검색어 입력을 통해 Pixabay API로 이미지 조회
+- 이미지 카드에서 조회수, 다운로드 수, 좋아요 수 확인 가능
+- 태그 클릭 시 해당 키워드로 다시 검색 가능
+- 반응형 레이아웃으로 다양한 화면 크기에서 사용 가능
 
-## React Compiler
+## 사용 기술
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React
+- Vite
+- Tailwind CSS
+- Pixabay API
 
-## Expanding the ESLint configuration
+## 실행 방법
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+1. 의존성 설치
+   ```bash
+   npm install
+   ```
+2. 환경 변수 설정
+   - 프로젝트 루트에 `.env` 파일을 생성하고 아래처럼 API 키를 설정합니다.
+   ```bash
+   VITE_API_KEY=your_pixabay_api_key
+   ```
+3. 개발 서버 실행
+   ```bash
+   npm run dev
+   ```
+
+## 프로젝트 설명
+
+사용자가 원하는 키워드를 입력하면 관련 이미지를 불러와 카드 형태로 표시하고, 각 이미지의 상세 정보와 외부 링크도 확인할 수 있습니다. 검색창과 태그 기반 탐색을 통해 직관적으로 이미지를 둘러볼 수 있도록 구성되어 있습니다.
